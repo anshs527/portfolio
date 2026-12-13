@@ -89,10 +89,10 @@ export default function ProjectDetailView({ project }: { project: Project }) {
           <ProjectLearning slug={project.slug} />
 
           <div className="mb-10">
-            <h3 className={`font-mono text-xs tracking-[0.2em] uppercase mb-4 ${accent}`}>Technologies</h3>
+            <h3 className={`text-sm font-semibold tracking-normal mb-4 ${accent}`}>Technologies</h3>
             <div className="flex flex-wrap gap-2">
               {project.tech.map((tech) => (
-                <span key={tech} className={`px-3 py-1 rounded text-sm font-mono ${chip}`}>
+                <span key={tech} className={`px-3 py-1 rounded text-sm font-medium ${chip}`}>
                   {tech}
                 </span>
               ))}
@@ -101,7 +101,7 @@ export default function ProjectDetailView({ project }: { project: Project }) {
 
           {project.components && (
             <div className="mb-10">
-              <h3 className={`font-mono text-xs tracking-[0.2em] uppercase mb-4 ${accent}`}>Components</h3>
+              <h3 className={`text-sm font-semibold tracking-normal mb-4 ${accent}`}>Components</h3>
               <div className="flex flex-wrap gap-2">
                 {project.components.map((c) => (
                   <span key={c} className={`px-3 py-1 rounded-full text-sm border ${clayChip}`}>
@@ -113,7 +113,7 @@ export default function ProjectDetailView({ project }: { project: Project }) {
           )}
 
           <div className={project.figures ? 'mb-10' : ''}>
-            <h3 className={`font-mono text-xs tracking-[0.2em] uppercase mb-4 ${accent}`}>{project.status === 'In Progress' ? 'Implementation & next steps' : 'Implementation details'}</h3>
+            <h3 className={`text-sm font-semibold tracking-normal mb-4 ${accent}`}>{project.status === 'In Progress' ? 'Implementation & next steps' : 'Implementation details'}</h3>
             <ul className={`space-y-4 ${body}`}>
               {project.highlights.map((h, i) => (
                 <li key={i} className="leading-relaxed flex gap-3">
@@ -126,7 +126,7 @@ export default function ProjectDetailView({ project }: { project: Project }) {
 
           {project.figures && (
             <div>
-              <h3 className={`font-mono text-xs tracking-[0.2em] uppercase mb-4 ${accent}`}>Results</h3>
+              <h3 className={`text-sm font-semibold tracking-normal mb-4 ${accent}`}>Results</h3>
               <div className="grid sm:grid-cols-2 gap-5">
                 {project.figures.map((fig) => (
                   <figure key={fig.src} className={`rounded-xl border overflow-hidden ${edge}`}>
