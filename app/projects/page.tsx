@@ -38,9 +38,9 @@ export default function Projects() {
       <div className="pt-32 px-6 pb-20">
         <div className="max-w-4xl mx-auto">
           <PageHeader
-            eyebrow="Work"
+            eyebrow="A few things I've made"
             title="Projects"
-            description="A collection of projects across systems, ML, and full-stack development."
+            description="Some things I've worked on, from systems and machine learning to web apps."
           />
 
           <div className="space-y-4">
@@ -81,7 +81,7 @@ export default function Projects() {
 
                 <div className="flex flex-wrap gap-2">
                   {project.tech.map((tech) => (
-                    <span key={tech} className={`px-2 py-1 rounded text-xs font-mono ${chip}`}>
+                    <span key={tech} className={`px-2 py-1 rounded text-xs font-medium ${chip}`}>
                       {tech}
                     </span>
                   ))}
