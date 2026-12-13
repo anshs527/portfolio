@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ansh Shah's Portfolio
 
-## Getting Started
+My personal portfolio site for selected projects, technical write-ups, and resume information.
 
-First, run the development server:
+Built with **Next.js 15**, **React 19**, **TypeScript**, and **Tailwind CSS 4**.
+
+## What's here
+
+- A responsive homepage with an introduction, current work, selected projects, and contact links.
+- Individual project pages with technical details, implementation notes, metrics, and figures where available.
+- Light and dark themes.
+- A resume page.
+- Reduced-motion support and keyboard-visible focus styles.
+
+Project content lives in `lib/data/projects.ts`. Profile and contact details live in `lib/data/profile.ts`.
+
+## Run locally
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+```
 
-## Learn More
+## Main directories
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/
+  components/     Shared navigation and page components
+  projects/       Project listing and detail pages
+  resume/         Resume page
+lib/
+  data/
+    profile.ts    Profile, bio, and contact details
+    projects.ts   Project descriptions and supporting data
+public/
+  images/         Static images used by the site
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+For the profile README, see [anshs527/anshs527](https://github.com/anshs527/anshs527).
