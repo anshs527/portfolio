@@ -93,20 +93,24 @@ export function OptimizerLearning() {
   const scenario = scenarios[scenarioIndex];
   return <>
     <section className="study-section" id="story">
-      <p className="font-note">The question</p>
-      <h2>Can infrastructure tune itself without losing correctness?</h2>
-      <p>The project starts with a simplified exchange: trading clients send orders through a gateway to a matching engine, which produces market data and execution reports. Instrumentation will show where time is spent before any optimizer changes the configuration.</p>
-      <p>This is an in-progress system design. The architecture and experiments below are planned work, not completed benchmark results.</p>
+      <p className="font-note">The system</p>
+      <h2>A small exchange, built to measure.</h2>
+      <p>The current local build connects two scripted C++20 trading clients to a simulated exchange over Aeron IPC. Orders pass through a gateway and matching engine; the market-data publisher sends sequenced order-book updates and snapshots using SBE.</p>
+      <p>The autonomous control plane and cloud experiments are still in development. No cloud benchmark or automatic configuration change is being presented as completed.</p>
     </section>
     <section className="study-section">
-      <h2>Planned order path and control loop.</h2>
+      <h2>The implemented order path.</h2>
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
-        {[['Trading client', 'Generates orders'], ['Order gateway', 'Validates and routes'], ['Matching engine', 'Executes against a book'], ['Market data', 'Publishes book and trades']].map(([title, detail], index) =>
+        {[['Trading clients', 'Two scripted clients submit and cancel orders'], ['Order gateway', 'Validates and routes messages over Aeron IPC'], ['Matching engine', 'Maintains the book and produces execution reports'], ['Market data', 'Publishes sequenced updates and snapshots with SBE']].map(([title, detail], index) =>
           <div key={title} className="lab relative"><span className="font-mono text-sm" style={{ color: 'var(--green)' }}>{String(index + 1).padStart(2, '0')}</span><h3 className="font-bold mt-3">{title}</h3><p className="text-sm">{detail}</p>{index < 3 && <span aria-hidden="true" className="hidden lg:block absolute -right-3 top-1/2 -translate-y-1/2 z-10" style={{ color: 'var(--green)' }}>→</span>}</div>
         )}
       </div>
-      <div className="formula mt-4">Observe latency and failures → propose a bounded change → run an experiment → keep or roll back</div>
-      <p>The first milestone is a working order path and baseline telemetry. The optimizer comes after there are measurements to compare.</p>
+      <p>Integration tests use the native Aeron driver. A slow consumer triggers publication backpressure, and the tests verify order routing and all 513 replies.</p>
+    </section>
+    <section className="study-section">
+      <h2>What comes next.</h2>
+      <p>The next phase is to establish repeatable cloud baselines, then test bounded configuration changes against p99 latency, throughput, recovery, and correctness. Any proposed change needs a measured improvement and a safe rollback path.</p>
+      <div className="formula mt-4">Collect telemetry → propose a bounded change → run an experiment → keep or roll back</div>
     </section>
     <section className="study-section">
       <h2>How would an experiment be judged?</h2>
