@@ -7,36 +7,15 @@ export default function Contours({ className = '' }: { className?: string }) {
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <path
-        d="M 60 420 Q 180 340 300 400 T 560 380 Q 680 360 760 430"
-        stroke="currentColor"
-        strokeWidth="1"
-        opacity="0.5"
-      />
-      <path
-        d="M 20 460 Q 160 400 320 450 T 600 420 Q 700 400 790 470"
-        stroke="currentColor"
-        strokeWidth="1"
-        opacity="0.4"
-      />
-      <path
-        d="M 0 500 Q 140 460 340 500 T 640 460 Q 730 445 800 510"
-        stroke="currentColor"
-        strokeWidth="1"
-        opacity="0.3"
-      />
-      <path
-        d="M 40 380 Q 200 280 340 350 T 580 330 Q 660 320 740 380"
-        stroke="currentColor"
-        strokeWidth="1"
-        opacity="0.6"
-      />
-      <path
-        d="M 90 340 Q 220 250 360 310 T 540 290 Q 610 285 690 335"
-        stroke="currentColor"
-        strokeWidth="1"
-        opacity="0.7"
-      />
+      <path d="M0 445 Q130 365 260 430 T520 410 T800 438" stroke="currentColor" strokeWidth="1.5" opacity="0.20" />
+      <path d="M0 480 Q150 405 300 468 T590 448 T800 475" stroke="currentColor" strokeWidth="1.5" opacity="0.16" />
+      <path d="M0 515 Q170 455 330 510 T650 492 T800 510" stroke="currentColor" strokeWidth="1.5" opacity="0.13" />
+      <path d="M75 402 Q205 320 330 390 T575 365 T760 400" stroke="currentColor" strokeWidth="1.5" opacity="0.15" />
+      <path d="M130 360 Q245 290 365 350 T560 330 T700 365" stroke="currentColor" strokeWidth="1.5" opacity="0.12" />
+      <g stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" opacity="0.20">
+        <path d="M670 332 V268 M670 268 L646 302 M670 268 L694 302 M670 288 L650 317 M670 288 L690 317" />
+        <path d="M718 355 V302 M718 302 L699 328 M718 302 L737 328 M718 320 L702 342 M718 320 L734 342" />
+      </g>
     </svg>
   );
 }
