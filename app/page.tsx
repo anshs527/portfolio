@@ -86,11 +86,10 @@ export default function Home() {
           <p className={`font-note ${accent}`}>In progress</p>
           <h2 id="current-work-title" className="font-display text-2xl md:text-3xl mb-3">Trading Infrastructure Optimizer</h2>
           <p className={`leading-relaxed max-w-3xl mb-5 ${faint}`}>
-            I&apos;m developing an electronic trading testbed to measure order flow, tail latency, and recovery under failures.
-            The planned optimizer will test small configuration changes against those measurements.
+            The local exchange path now connects two C++20 trading clients through Aeron IPC, a gateway, and a matching engine. I&apos;m working toward cloud experiments and telemetry-driven configuration tuning.
           </p>
           <Link href="/projects/trading-infrastructure-optimizer" className={`inline-flex items-center gap-2 font-bold ${accent}`}>
-            Read the project plan <ArrowUpRight size={18} aria-hidden="true" />
+            See implementation and next steps <ArrowUpRight size={18} aria-hidden="true" />
           </Link>
         </div>
       </section>
@@ -101,8 +100,9 @@ export default function Home() {
           <h2 id="selected-work" className="text-3xl md:text-4xl mb-8">Projects</h2>
           <div className="grid md:grid-cols-2 gap-5">
             {[
-              { slug: 'multi-venue-order-book', icon: Activity, category: 'Market data · Distributed systems', title: 'Market data across three exchanges', description: 'From WebSocket updates to reconstructed books, analytics, and a live API.' },
-              { slug: 'rf-modulation-classifier', icon: Radio, category: 'Signal processing · C++ · ML', title: 'Classifying radio signals', description: 'From raw IQ samples to a measured C++ inference pipeline.' },
+              { slug: 'trading-infrastructure-optimizer', icon: Activity, category: 'C++20 · Aeron IPC · SBE', title: 'Low-latency trading infrastructure', description: 'Two trading clients, a simulated exchange, SBE market data, and backpressure tests.' },
+              { slug: 'rf-modulation-classifier', icon: Radio, category: 'Signal processing · C++ · ML', title: 'Classifying radio signals', description: 'A 24-class CNN with a measured C++ ONNX inference pipeline.' },
+              { slug: 'stripe-fundraisers', icon: Code, category: 'Payments · TypeScript · Stripe Connect', title: 'Stripe Fundraisers', description: 'A Connect prototype with idempotent settlement and tested refund handling.' },
             ].map((item) => {
               const project = projects.find((entry) => entry.slug === item.slug);
               if (!project) return null;
