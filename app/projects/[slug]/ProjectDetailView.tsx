@@ -44,7 +44,7 @@ export default function ProjectDetailView({ project }: { project: Project }) {
           {project.status === 'In Progress' && (
             <div className={`rounded-xl border p-5 mb-8 ${surface} ${edge}`}>
               <p className={`font-note mb-1 ${accent}`}>In progress</p>
-              <p className={`text-sm ${muted}`}>This page describes the intended system and the work ahead. Performance results will be added after experiments are run.</p>
+              <p className={`text-sm ${muted}`}>The local exchange path and failure-path tests are implemented. Cloud experiments and telemetry-driven tuning are still in progress; performance results will be added after those experiments are run.</p>
             </div>
           )}
 
@@ -89,7 +89,7 @@ export default function ProjectDetailView({ project }: { project: Project }) {
           <ProjectLearning slug={project.slug} />
 
           <div className="mb-10">
-            <h3 className={`font-mono text-xs tracking-[0.2em] uppercase mb-4 ${accent}`}>{project.status === 'In Progress' ? 'Tools under consideration' : 'Technologies'}</h3>
+            <h3 className={`font-mono text-xs tracking-[0.2em] uppercase mb-4 ${accent}`}>Technologies</h3>
             <div className="flex flex-wrap gap-2">
               {project.tech.map((tech) => (
                 <span key={tech} className={`px-3 py-1 rounded text-sm font-mono ${chip}`}>
@@ -113,7 +113,7 @@ export default function ProjectDetailView({ project }: { project: Project }) {
           )}
 
           <div className={project.figures ? 'mb-10' : ''}>
-            <h3 className={`font-mono text-xs tracking-[0.2em] uppercase mb-4 ${accent}`}>{project.status === 'In Progress' ? 'Project plan' : 'Implementation details'}</h3>
+            <h3 className={`font-mono text-xs tracking-[0.2em] uppercase mb-4 ${accent}`}>{project.status === 'In Progress' ? 'Implementation & next steps' : 'Implementation details'}</h3>
             <ul className={`space-y-4 ${body}`}>
               {project.highlights.map((h, i) => (
                 <li key={i} className="leading-relaxed flex gap-3">
