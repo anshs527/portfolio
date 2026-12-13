@@ -56,10 +56,11 @@ export default function Home() {
                 priority
               />
             </div>
-            <div>
+            <div className="flex items-center gap-3">
               <h1 className="font-display text-5xl md:text-7xl leading-[1.05]">
                 Ansh Shah
               </h1>
+              <Image src="/images/bear-mark.svg" alt="" width={38} height={38} className="mt-2" />
             </div>
           </div>
 
@@ -83,13 +84,13 @@ export default function Home() {
 
       <section className="px-6 py-10" aria-labelledby="current-work-title">
         <div className={`max-w-4xl mx-auto rounded-xl border p-7 md:p-9 ${surface} ${edge}`}>
-          <p className={`font-note ${accent}`}>In progress</p>
-          <h2 id="current-work-title" className="font-display text-2xl md:text-3xl mb-3">Trading Infrastructure Optimizer</h2>
+          <p className={`font-note ${accent}`}>Lately</p>
+          <h2 id="current-work-title" className="font-display text-2xl md:text-3xl mb-3">A trading systems project</h2>
           <p className={`leading-relaxed max-w-3xl mb-5 ${faint}`}>
-            The local exchange path now connects two C++20 trading clients through Aeron IPC, a gateway, and a matching engine. I&apos;m working toward cloud experiments and telemetry-driven configuration tuning.
+            I&apos;ve been building a small electronic trading system in C++20. It connects two trading clients to an exchange over Aeron. Next I'm working on cloud experiments and ways to tune it using performance data.
           </p>
           <Link href="/projects/trading-infrastructure-optimizer" className={`inline-flex items-center gap-2 font-bold ${accent}`}>
-            See implementation and next steps <ArrowUpRight size={18} aria-hidden="true" />
+            Take a look <ArrowUpRight size={18} aria-hidden="true" />
           </Link>
         </div>
       </section>
@@ -100,9 +101,9 @@ export default function Home() {
           <h2 id="selected-work" className="text-3xl md:text-4xl mb-8">Projects</h2>
           <div className="grid md:grid-cols-2 gap-5">
             {[
-              { slug: 'trading-infrastructure-optimizer', icon: Activity, category: 'C++20 · Aeron IPC · SBE', title: 'Low-latency trading infrastructure', description: 'Two trading clients, a simulated exchange, SBE market data, and backpressure tests.' },
-              { slug: 'rf-modulation-classifier', icon: Radio, category: 'Signal processing · C++ · ML', title: 'Classifying radio signals', description: 'A 24-class CNN with a measured C++ ONNX inference pipeline.' },
-              { slug: 'stripe-fundraisers', icon: Code, category: 'Payments · TypeScript · Stripe Connect', title: 'Stripe Fundraisers', description: 'A Connect prototype with idempotent settlement and tested refund handling.' },
+              { slug: 'trading-infrastructure-optimizer', icon: Activity, category: 'Systems project', title: 'Trading infrastructure', description: 'A small electronic exchange with order routing, market data, and failure testing.' },
+              { slug: 'rf-modulation-classifier', icon: Radio, category: 'Machine learning', title: 'RF modulation classifier', description: 'A model that identifies 24 types of radio signals, with a C++ inference pipeline.' },
+              { slug: 'stripe-fundraisers', icon: Code, category: 'Hackathon project', title: 'Stripe Fundraisers', description: 'A fundraising app built around Stripe Connect, payments, and settlement.' },
             ].map((item) => {
               const project = projects.find((entry) => entry.slug === item.slug);
               if (!project) return null;
@@ -122,7 +123,7 @@ export default function Home() {
       {/* About Section */}
       <section id="about" className="flex items-center px-6 py-20">
         <div className="max-w-6xl mx-auto w-full">
-          <p className={`font-note text-2xl -rotate-1 mb-1 ${clay}`}>a bit about me</p>
+          <p className={`font-note text-lg mb-2 ${clay}`}>a bit about me</p>
           <h2 className="font-display text-3xl md:text-4xl mb-12">Background</h2>
 
           <div className="grid lg:grid-cols-[1.3fr_1fr] gap-16 items-start">
