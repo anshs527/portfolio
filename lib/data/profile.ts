@@ -14,7 +14,7 @@ export const profile = {
     'Full-stack application development',
     'Data pipelines & analytics',
   ],
-  techTags: ['Python', 'C++', 'PyTorch', 'React', 'Next.js', 'TypeScript', 'PostgreSQL', 'FastAPI'],
+  techTags: ['C++20', 'Aeron', 'SBE', 'Python', 'PyTorch', 'ONNX Runtime', 'TypeScript', 'React', 'FastAPI', 'PostgreSQL'],
   contact: {
     email: 'anshks2@illinois.edu',
     phone: '708-843-1130',
