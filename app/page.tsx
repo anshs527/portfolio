@@ -87,7 +87,7 @@ export default function Home() {
           <p className={`font-note ${accent}`}>Lately</p>
           <h2 id="current-work-title" className="font-display text-2xl md:text-3xl mb-3">A trading systems project</h2>
           <p className={`leading-relaxed max-w-3xl mb-5 ${faint}`}>
-            I&apos;ve been building a small electronic trading system in C++20. It connects two trading clients to an exchange over Aeron. Next I'm working on cloud experiments and ways to tune it using performance data.
+            I&apos;ve been building a small electronic trading system in C++20. It connects two trading clients to an exchange over Aeron. Next I&apos;m working on cloud experiments and ways to tune it using performance data.
           </p>
           <Link href="/projects/trading-infrastructure-optimizer" className={`inline-flex items-center gap-2 font-bold ${accent}`}>
             Take a look <ArrowUpRight size={18} aria-hidden="true" />
