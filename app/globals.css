@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  --bg-dark: #131c18;
-  --surface-dark: #1c2922;
-  --edge-dark: #34483c;
-  --ink-dark: #edf3ec;
-  --faint-dark: #b0bdb2;
-  --accent-dark: #a4cbaa;
-  --accent-hover-dark: #85b28f;
-  --accent-ink-dark: #10130f;
+  --bg-dark: #0B1220;
+  --surface-dark: #111C2E;
+  --edge-dark: #263C59;
+  --ink-dark: #EAF0F8;
+  --faint-dark: #A8B6C8;
+  --accent-dark: #5B8CFF;
+  --accent-hover-dark: #7BA3FF;
+  --accent-ink-dark: #08101F;
 
-  --bg-light: #f5f8f2;
-  --surface-light: #ffffff;
-  --edge-light: #d6e1d2;
-  --ink-light: #203b2c;
-  --faint-light: #566653;
-  --accent-light: #356344;
-  --accent-hover-light: #395c40;
-  --accent-ink-light: #f5f8f2;
+  --bg-light: #F7F9FC;
+  --surface-light: #FFFFFF;
+  --edge-light: #D9E1EE;
+  --ink-light: #172033;
+  --faint-light: #5B6678;
+  --accent-light: #245DDB;
+  --accent-hover-light: #194BB8;
+  --accent-ink-light: #F7F9FC;
 
-  --clay-dark: #a4cbaa;
-  --clay-light: #356344;
+  --clay-dark: #F2B866;
+  --clay-light: #A96312;
 }
 
 @theme inline {
