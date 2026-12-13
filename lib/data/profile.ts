@@ -1,20 +1,20 @@
 export const profile = {
   name: 'Ansh Shah',
-  currentTitle: 'Student Researcher – GNSS Systems',
-  currentOrg: 'UIUC Financial Technology Lab',
+  currentTitle: 'Math & Computer Science @ UIUC',
+  currentOrg: 'University of Illinois Urbana-Champaign',
   heroTagline:
-    'Student Researcher – GNSS Systems at the UIUC Financial Technology Lab, building ML and systems software.',
+    'I like building software, learning how things work, and making things that are useful.',
   bio: [
-    "I'm a Math and Computer Science student at UIUC. At the Financial Technology Lab, I work on GNSS receiver automation and positioning analysis.",
-    "My other projects include a C++ radio-classification pipeline and a multi-exchange order-book service. I'm now developing a testbed for measuring latency in electronic trading systems. Outside of that, I like cooking and reading.",
+    "I'm a Math and Computer Science student at UIUC. I enjoy working on projects that mix careful engineering with a bit of experimentation.",
+    "Lately, I've been building systems software, working on applied ML, and making small web projects. Outside of that, I like cooking, reading, and getting outside when I can.",
   ],
   whatIDo: [
-    'Systems & ML engineering',
-    'Real-time signal processing',
-    'Full-stack application development',
-    'Data pipelines & analytics',
+    'Systems and backend projects',
+    'Applied machine learning',
+    'Full-stack applications',
+    'Data and research',
   ],
-  techTags: ['C++20', 'Aeron', 'SBE', 'Python', 'PyTorch', 'ONNX Runtime', 'TypeScript', 'React', 'FastAPI', 'PostgreSQL'],
+  techTags: ['C++', 'Python', 'TypeScript', 'PyTorch', 'Linux', 'Aeron', 'PostgreSQL'],
   contact: {
     email: 'anshks2@illinois.edu',
     phone: '708-843-1130',
