@@ -16,7 +16,7 @@ export default function PageHeader({ eyebrow, title, description }: PageHeaderPr
 
   return (
     <div className="mb-14">
-      <p className={`font-note text-2xl -rotate-1 mb-1 ${clay}`}>{eyebrow}</p>
+      <p className={`font-note text-base mb-2 ${clay}`}>{eyebrow}</p>
       <h1 className={`font-display text-4xl md:text-5xl ${ink}`}>{title}</h1>
       {description && <p className={`mt-4 text-lg max-w-xl leading-relaxed ${faint}`}>{description}</p>}
     </div>
