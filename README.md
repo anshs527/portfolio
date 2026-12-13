@@ -2,6 +2,8 @@
 
 My personal site, with a few projects, some notes about how they work, and my resume.
 
+[Visit the site](https://anshs.me)
+
 Built with Next.js, React, TypeScript, and Tailwind CSS.
 
 ## Run it locally
