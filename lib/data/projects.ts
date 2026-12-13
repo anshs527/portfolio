@@ -28,17 +28,23 @@ const RF_RAW = 'https://raw.githubusercontent.com/anshs527/rf-modulation-classif
 export const projects: Project[] = [
   {
     slug: 'trading-infrastructure-optimizer',
-    title: 'Trading Infrastructure Optimizer',
+    title: 'Autonomous Low-Latency Trading Infrastructure',
     year: '2026',
     status: 'In Progress',
-    tech: ['Aeron (planned)', 'Java / C++', 'Python', 'GCP (planned)'],
+    tech: ['C++20', 'Aeron IPC', 'SBE', 'CMake', 'GoogleTest'],
     summary:
-      'An electronic trading testbed for measuring order flow, tail latency, and failure recovery. The longer-term goal is an optimizer that tests small configuration changes and keeps only measured improvements.',
-    highlights: [
-      'The proposed testbed has trading clients, an order gateway, matching engines, a market-data service, and a separate execution-report path.',
-      'The first milestone is a working order path with latency, throughput, and queue-depth instrumentation before introducing automated tuning.',
-      'Later experiments will compare baseline and tuned configurations under burst traffic and failures, with checks that can reject or roll back harmful changes.',
+      'A C++20 electronic trading testbed connecting two trading clients to a simulated exchange over Aeron IPC. Orders route through a gateway and matching engine, while SBE carries sequenced market-data updates and snapshots.',
+    metrics: [
+      { label: 'Trading clients', value: '2' },
+      { label: 'Replies verified', value: '513' },
     ],
+    components: ['Trading clients', 'Order gateway', 'Matching engine', 'SBE market data', 'Aeron IPC integration tests'],
+    highlights: [
+      'Integrated two C++20 trading clients with a simulated exchange over Aeron IPC, routing orders through a gateway and matching engine and publishing sequenced order-book updates and snapshots using SBE.',
+      'Added integration tests for trading failure paths using the native Aeron driver; triggered publication backpressure with a slow consumer and verified order routing and all 513 replies.',
+      'Designing GCP and Azure experiments and an agentic control plane to analyze telemetry, optimize VM sizing and service placement, and benchmark infrastructure changes against p99 latency, throughput, and correctness. These cloud experiments and the control plane are still in progress.',
+    ],
+    github: 'https://github.com/anshs527/group-02-aeron',
   },
   {
     slug: 'multi-venue-order-book',
@@ -99,6 +105,26 @@ export const projects: Project[] = [
       },
     ],
     github: 'https://github.com/anshs527/rf-modulation-classifier',
+  },
+  {
+    slug: 'stripe-fundraisers',
+    title: 'Stripe Fundraisers',
+    year: '2026',
+    status: 'Completed',
+    tech: ['TypeScript', 'Next.js', 'Stripe Connect', 'Prisma'],
+    summary:
+      'A Stripe Connect prototype that lets businesses fund donations from sales while customers round up purchases at checkout.',
+    metrics: [
+      { label: 'Hackathon placement', value: '2nd' },
+      { label: 'Allocation combinations', value: '896' },
+      { label: 'Settlement scenarios', value: '6' },
+    ],
+    components: ['Merchant onboarding', 'Donation checkout', 'Idempotent webhook settlement', 'Refund handling'],
+    highlights: [
+      'Placed 2nd at the Stripe Hackathon with a Stripe Connect prototype enabling businesses to fund donations from sales and customers to round up purchases at checkout.',
+      'Implemented idempotent webhook settlement and full-refund transfer reversals; verified cent-exact payment allocation across 896 input combinations and six settlement scenarios, including duplicate webhooks and recovery after a successful transfer but failed database write.',
+    ],
+    github: 'https://github.com/anshs527/stripe-hackathon',
   },
   {
     slug: 'nba-betting-analytics',
