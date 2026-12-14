@@ -1,5 +1,7 @@
 # Ansh's portfolio
 
+[![CI](https://github.com/anshs527/portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anshs527/portfolio/actions/workflows/ci.yml)
+
 My personal site, with a few projects, some notes about how they work, and my resume.
 
 [Visit the site](https://anshs.me)
